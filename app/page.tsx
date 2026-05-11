@@ -12,7 +12,7 @@ export default function DashboardPage() {
   const [activeTab, setActiveTab] = useState<'events' | 'timeline'>('events');
 
   const statusColors: Record<string, string> = {
-    active: 'bg-green-500',
+    active: 'bg-green-600',
     escalating: 'bg-red-500',
     stable: 'bg-amber-500',
   };
